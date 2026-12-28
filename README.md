@@ -2,17 +2,53 @@
 
 **Agentic AI · Process automation · Turning complex problems into intelligent systems**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat)
+**Generative AI & agents**<br>
+![LLM](https://img.shields.io/badge/LLM-5B21B6?style=flat)
 ![RAG](https://img.shields.io/badge/RAG-5B21B6?style=flat)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)
+![A2A](https://img.shields.io/badge/A2A-5B21B6?style=flat)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat)
+![Ollama](https://img.shields.io/badge/Ollama-222222?style=flat&logo=ollama&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=flat&logo=openrouter&logoColor=white)
+![Devstral](https://img.shields.io/badge/Devstral-FA520F?style=flat&logo=mistralai&logoColor=white)
+![DeepSeek R1](https://img.shields.io/badge/DeepSeek_R1-4D6BFE?style=flat&logo=deepseek&logoColor=white)
+
+**Cloud & DevOps**<br>
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat)
+![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=flat)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D4?style=flat)
+![Entra ID](https://img.shields.io/badge/Entra_ID-0078D4?style=flat)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-444444?style=flat)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Argo Workflows](https://img.shields.io/badge/Argo_Workflows-EF7B4D?style=flat&logo=argo&logoColor=white)
+
+**Automation & integration**<br>
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat)
+![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0078D4?style=flat)
+![SharePoint](https://img.shields.io/badge/SharePoint-038387?style=flat)
+![Teams](https://img.shields.io/badge/Teams-6264A7?style=flat)
+![REST API](https://img.shields.io/badge/REST_API-444444?style=flat)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+
+**Data & machine learning**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat&logo=qdrant&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-017CEE?style=flat)
+![CNN](https://img.shields.io/badge/CNN-444444?style=flat)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat)
+![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=flat)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
 
 👋 Hi, I'm Yosri, an AI engineer specialized in designing and deploying **generative AI solutions in production**: AI agents and process automation. I hold an engineering degree from **ESIEA**, with a specialization in Artificial Intelligence and Data Science.
 
