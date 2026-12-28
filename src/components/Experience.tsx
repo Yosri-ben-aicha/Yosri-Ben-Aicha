@@ -3,6 +3,7 @@
 import Section from "./Section";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import TechText from "./TechText";
 import { Separator } from "@/components/ui/separator";
 import { Briefcase, MapPin } from "lucide-react";
 
@@ -156,7 +157,7 @@ export default function Experience() {
                 )}
               </div>
 
-              <p className="text-muted-foreground mb-6 leading-relaxed">{exp.description}</p>
+              <p className="text-muted-foreground mb-6 leading-relaxed"><TechText>{exp.description}</TechText></p>
 
               {exp.achievements.length > 0 && (
                 <div className="mb-6">
@@ -168,7 +169,7 @@ export default function Experience() {
                     {exp.achievements.map((achievement, achIndex) => (
                       <li key={achIndex} className="flex items-start gap-3">
                         <div className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0"></div>
-                        <span className="text-muted-foreground">{achievement}</span>
+                        <span className="text-muted-foreground"><TechText>{achievement}</TechText></span>
                       </li>
                     ))}
                   </ul>
@@ -176,7 +177,7 @@ export default function Experience() {
               )}
 
               <div>
-                <h5 className="text-sm font-semibold mb-3">Technologies & Outils</h5>
+                <h5 className="text-base font-semibold mb-3">Technologies & Outils</h5>
                 <div className="flex flex-wrap gap-2">
                   {exp.technologies.map((tech, techIndex) => (
                     <Badge key={techIndex} className="tech-badge">

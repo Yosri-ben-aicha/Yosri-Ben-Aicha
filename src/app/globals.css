@@ -213,5 +213,5 @@ html, body {
 }
 
 .tech-badge {
-  @apply px-3 py-1 rounded-md bg-secondary/50 text-foreground text-sm border border-primary/20 hover:border-primary/50 transition-all;
+  @apply px-3 py-1.5 rounded-md bg-primary/20 text-white text-sm sm:text-base font-semibold border border-primary/60 hover:bg-primary/30 hover:border-primary transition-all;
 }

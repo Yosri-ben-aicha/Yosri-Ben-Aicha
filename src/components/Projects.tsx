@@ -3,6 +3,7 @@
 import Section from "./Section";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import TechText from "./TechText";
 import { FileText, BarChart, Brain } from "lucide-react";
 
 const projects = [
@@ -67,7 +68,7 @@ export default function Projects() {
                   <h4 className="text-xl font-bold mb-3">{project.title}</h4>
                   <p className="text-sm text-muted-foreground mb-4">{project.date}</p>
                   <p className="text-muted-foreground mb-4 leading-relaxed text-sm">
-                    {project.description}
+                    <TechText>{project.description}</TechText>
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {project.technologies.map((tech, techIndex) => (

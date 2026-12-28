@@ -14,12 +14,15 @@ const quickTech = [
   "LLM",
   "LangChain",
   "LangGraph",
+  "LangSmith",
   "MCP",
   "RAG",
   "n8n",
   "Qdrant",
   "Azure",
   "GitHub Actions",
+  "Docker",
+  "Kubernetes",
 ];
 
 export default function Hero({ onContactClick }: HeroProps) {
@@ -118,7 +121,7 @@ export default function Hero({ onContactClick }: HeroProps) {
                   <Badge
                     key={index}
                     variant="outline"
-                    className="text-xs border-primary/20 hover:border-primary/50 transition-colors"
+                    className="tech-badge"
                   >
                     {tech}
                   </Badge>

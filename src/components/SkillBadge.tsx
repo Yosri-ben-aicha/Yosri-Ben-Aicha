@@ -61,7 +61,7 @@ export default function SkillBadge({ name, icon: Icon, color }: SkillBadgeProps)
                   className={`
                     ${color} 
                     px-3 py-2 sm:px-4 sm:py-2.5 
-                    text-xs sm:text-sm font-medium 
+                    text-sm sm:text-base font-semibold 
                     border 
                     transition-all 
                     cursor-pointer 
